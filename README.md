@@ -24,8 +24,8 @@
 
 | Component | Target URL / Action | Notes |
 | :--- | :--- | :--- |
-| 🖥️ **Local Web Terminal** | **[http://localhost:3000](http://localhost:3000)** | Full interactive dark-mode terminal (starts via `npm run dev` or Docker) |
-| 📑 **Interactive API Docs** | **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)** | Interactive FastAPI Swagger UI & OpenAPI schema tester |
+| 🖥️ **Local Web Terminal** | **[http://localhost:3001](http://localhost:3001)** | Full interactive dark-mode terminal (starts via `npm run dev`) |
+| 📑 **Interactive API Docs** | **[http://127.0.0.1:8001/docs](http://127.0.0.1:8001/docs)** | Interactive FastAPI Swagger UI & OpenAPI schema tester |
 | 📦 **GitHub Repository** | **[github.com/mohan2-hash/marketmind-Ai](https://github.com/mohan2-hash/marketmind-Ai)** | Source code, test suites & documentation |
 | ⚙️ **GitHub Actions CI** | **[CI Workflow Runs](https://github.com/mohan2-hash/marketmind-Ai/actions)** | Automated Python backend tests + React/Vite TypeScript build checks |
 | ▲ **Deploy Frontend (Vercel)** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmohan2-hash%2Fmarketmind-Ai&root-directory=frontend) | 1-click cloud deployment for the React/Vite UI |
@@ -303,9 +303,9 @@ pip install -r requirements.txt
 python test_services.py
 
 # Start FastAPI development server
-uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload
 ```
-*The API Swagger console will be available at: **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)***
+*The API Swagger console will be available at: **[http://127.0.0.1:8001/docs](http://127.0.0.1:8001/docs)***
 
 #### 3. Start the Frontend Application
 Open a **new terminal window**:
@@ -322,7 +322,7 @@ npm test
 # Start the Vite development server
 npm run dev
 ```
-*The Web Terminal will launch at: **[http://localhost:3000](http://localhost:3000)***
+*The Web Terminal will launch at: **[http://localhost:3001](http://localhost:3001)***
 
 ---
 
