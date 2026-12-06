@@ -14,7 +14,7 @@
 
 **An institutional-grade, full-stack financial technology terminal combining real-time equity analytics, mathematical indicators, fundamental valuation, quantitative risk modeling, and leakage-free walk-forward machine learning.**
 
-[Explore Platform](#-core-platform-modules) • [Live Demo](#-live-access--deployments) • [Architecture](#-system-architecture) • [ML Engine](#-machine-learning-forecasting-engine) • [Quickstart](#-local-installation--quickstart)
+[Explore Platform](#-core-platform-modules) • [Screenshots](#-platform-screenshots) • [Live Demo](#-live-access--deployments) • [Architecture](#-system-architecture) • [ML Engine](#-machine-learning-forecasting-engine) • [Quickstart](#-local-installation--quickstart)
 
 </div>
 
@@ -22,14 +22,41 @@
 
 ## 🌐 Live Access & Deployments
 
-| Component | Target URL | Notes |
+| Component | Target URL / Action | Notes |
 | :--- | :--- | :--- |
-| 🖥️ **Web Terminal UI** | **[marketmind-ai.vercel.app](https://marketmind-ai.vercel.app)** *(or `http://localhost:3000`)* | Full interactive dark-mode terminal |
-| 📑 **Interactive API Docs** | **[FastAPI Swagger UI](http://127.0.0.1:8000/docs)** | Interactive OpenAPI test console |
-| 📦 **GitHub Repository** | **[github.com/mohan2-hash/marketmind-Ai](https://github.com/mohan2-hash/marketmind-Ai)** | Source code, test suites & CI/CD |
-| 🐳 **Docker Container** | `docker-compose up --build` | Full-stack containerized deployment |
+| 🖥️ **Local Web Terminal** | **[http://localhost:3000](http://localhost:3000)** | Full interactive dark-mode terminal (starts via `npm run dev` or Docker) |
+| 📑 **Interactive API Docs** | **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)** | Interactive FastAPI Swagger UI & OpenAPI schema tester |
+| 📦 **GitHub Repository** | **[github.com/mohan2-hash/marketmind-Ai](https://github.com/mohan2-hash/marketmind-Ai)** | Source code, test suites & documentation |
+| ⚙️ **GitHub Actions CI** | **[CI Workflow Runs](https://github.com/mohan2-hash/marketmind-Ai/actions)** | Automated Python backend tests + React/Vite TypeScript build checks |
+| ▲ **Deploy Frontend (Vercel)** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmohan2-hash%2Fmarketmind-Ai&root-directory=frontend) | 1-click cloud deployment for the React/Vite UI |
+| ☁️ **Deploy Backend (Render)** | **[Deploy on Render](https://render.com/deploy?repo=https://github.com/mohan2-hash/marketmind-Ai)** | Cloud deployment for the FastAPI + ML backend |
+| 🐳 **Docker Compose** | `docker-compose up --build` | Full-stack containerized local deployment |
 
 > **Zero Setup Requirement**: MarketMind AI features an internal deterministic market data provider with historical calibration for both Indian and US equities. You can run, test, and explore every single feature immediately without external API keys or paid subscriptions.
+
+---
+
+## 📸 Platform Screenshots
+
+> Captured directly from the running MarketMind AI application (`1440×900` dark terminal view).
+
+### 1. Landing Page & Institutional Terminal Overview
+![MarketMind AI Landing Page](docs/screenshots/landing-page.png)
+
+### 2. Dual-Market Overview Dashboard (India NSE/BSE & US NASDAQ/NYSE)
+![MarketMind AI Market Overview Dashboard](docs/screenshots/market-dashboard.png)
+
+### 3. Stock Details & Interactive TradingView Candlestick Chart
+![MarketMind AI Stock Candlestick Chart](docs/screenshots/stock-candlestick.png)
+
+### 4. AI Prediction Centre (Walk-Forward Multi-Horizon Forecasts)
+![MarketMind AI Prediction Centre](docs/screenshots/ai-predictions.png)
+
+### 5. Technical Analysis Studio (RSI, MACD, Pivots & Candlestick Patterns)
+![MarketMind AI Technical Analysis Studio](docs/screenshots/technical-analysis.png)
+
+### 6. Virtual Portfolio Simulator & Sector Diversification
+![MarketMind AI Portfolio Simulator](docs/screenshots/portfolio-simulator.png)
 
 ---
 
