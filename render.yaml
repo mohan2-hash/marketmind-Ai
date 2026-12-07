@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: marketmind-ai-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: DEFAULT_PROVIDER
+        value: demo
+      - key: DEMO_MODE_DEFAULT
+        value: "true"
+      - key: DATABASE_URL
+        value: sqlite:///./marketmind.db
