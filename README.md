@@ -2,6 +2,8 @@
 
 <div align="center">
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-brightgreen?style=flat&logo=vercel&logoColor=white)](https://crypto-phi-puce.vercel.app/)
+[![Backend API](https://img.shields.io/badge/Backend%20API-Render-46E3B7?style=flat&logo=render&logoColor=black)](https://marketmind-ai-api-ddtt.onrender.com/docs)
 [![CI Pipeline](https://github.com/mohan2-hash/marketmind-Ai/actions/workflows/ci.yml/badge.svg)](https://github.com/mohan2-hash/marketmind-Ai/actions)
 [![Python Version](https://img.shields.io/badge/python-3.11+-3776AB.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -14,25 +16,29 @@
 
 **An institutional-grade, full-stack financial technology terminal combining real-time equity analytics, mathematical indicators, fundamental valuation, quantitative risk modeling, and leakage-free walk-forward machine learning.**
 
-[Explore Platform](#-core-platform-modules) • [Screenshots](#-platform-screenshots) • [Live Demo](#-live-access--deployments) • [Architecture](#-system-architecture) • [ML Engine](#-machine-learning-forecasting-engine) • [Quickstart](#-local-installation--quickstart)
+[Live Demo](#-live-demo) • [Explore Platform](#-core-platform-modules) • [Screenshots](#-platform-screenshots) • [Architecture](#-system-architecture) • [ML Engine](#-machine-learning-forecasting-engine) • [Quickstart](#-local-installation--quickstart)
 
 </div>
 
 ---
 
-## 🌐 Live Access & Deployments
+## Live Demo
 
-| Component | Target URL / Action | Notes |
+**Live Website:** [https://crypto-phi-puce.vercel.app/](https://crypto-phi-puce.vercel.app/)
+
+- **Deployment Platform:** **Vercel** (React + TypeScript + Vite Frontend) & **Render** (Python 3.11 FastAPI + Scikit-learn Backend)
+- **Application Status:** 🟢 **Live & Operational** *(Note: Render free-tier backend spins down after inactivity and may take ~20–40 seconds to wake up on the very first request.)*
+
+| Component | Live / Target URL | Notes |
 | :--- | :--- | :--- |
-| 🖥️ **Local Web Terminal** | **[http://localhost:3001](http://localhost:3001)** | Full interactive dark-mode terminal (starts via `npm run dev`) |
-| 📑 **Interactive API Docs** | **[http://127.0.0.1:8001/docs](http://127.0.0.1:8001/docs)** | Interactive FastAPI Swagger UI & OpenAPI schema tester |
-| 📦 **GitHub Repository** | **[github.com/mohan2-hash/marketmind-Ai](https://github.com/mohan2-hash/marketmind-Ai)** | Source code, test suites & documentation |
+| 🌐 **Live Web Application** | **[https://crypto-phi-puce.vercel.app/](https://crypto-phi-puce.vercel.app/)** | Public HTTPS production deployment on Vercel |
+| ⚡ **Live Backend API (Swagger)** | **[https://marketmind-ai-api-ddtt.onrender.com/docs](https://marketmind-ai-api-ddtt.onrender.com/docs)** | Public HTTPS FastAPI OpenAPI docs on Render |
+| ❤️ **Backend Health Check** | **[https://marketmind-ai-api-ddtt.onrender.com/api/health](https://marketmind-ai-api-ddtt.onrender.com/api/health)** | Live production JSON status endpoint |
+| 📦 **GitHub Repository** | **[github.com/mohan2-hash/marketmind-Ai](https://github.com/mohan2-hash/marketmind-Ai)** | Source code, test suites & CI/CD |
 | ⚙️ **GitHub Actions CI** | **[CI Workflow Runs](https://github.com/mohan2-hash/marketmind-Ai/actions)** | Automated Python backend tests + React/Vite TypeScript build checks |
-| ▲ **Deploy Frontend (Vercel)** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmohan2-hash%2Fmarketmind-Ai&root-directory=frontend) | 1-click cloud deployment for the React/Vite UI |
-| ☁️ **Deploy Backend (Render)** | **[Deploy on Render](https://render.com/deploy?repo=https://github.com/mohan2-hash/marketmind-Ai)** | Cloud deployment for the FastAPI + ML backend |
-| 🐳 **Docker Compose** | `docker-compose up --build` | Full-stack containerized local deployment |
+| 🖥️ **Local Dev Terminal** | `http://localhost:3001` / `http://127.0.0.1:8001/docs` | Local development servers (or `docker-compose up --build`) |
 
-> **Zero Setup Requirement**: MarketMind AI features an internal deterministic market data provider with historical calibration for both Indian and US equities. You can run, test, and explore every single feature immediately without external API keys or paid subscriptions.
+> **Zero Setup Requirement**: MarketMind AI features an internal deterministic market data provider with historical calibration for both Indian and US equities. You can explore every single feature immediately on the live website or locally without external API keys or paid subscriptions.
 
 ---
 
